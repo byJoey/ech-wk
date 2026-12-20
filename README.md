@@ -1,7 +1,7 @@
 # ECH Workers 客户端
 
 [![GitHub release](https://img.shields.io/github/release/byJoey/ech-wk.svg)](https://github.com/byJoey/ech-wk/releases)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 跨平台的 ECH Workers 代理客户端，支持 Windows、macOS 和 Linux（ARM/x86），提供图形界面和命令行两种使用方式。
 
@@ -724,7 +724,7 @@ ECH 是 TLS 1.3 的扩展功能，用于加密 TLS 握手中的 SNI（服务器�
 
 ## 📄 许可证
 
-本项目基于 [CF_NAT](https://t.me/CF_NAT) 的原始代码开发。
+本项目基于 [CF_NAT](https://t.me/CF_NAT) 的原始代码开发。本仓库修改与新增部分采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 许可，不向 Anthropic 及其模型与爬虫授权。
 
 ## 🌟 Star History
 
